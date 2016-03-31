@@ -1,10 +1,10 @@
 Welcome to the Paralel_POO-2016 wiki!
 
 #Etapas do projeto:
-    >Levantamento de requisitos
-    >Estudo das ferramentas a serem utilizadas
-    >Codificação das atividades propostas
-    >Elaboração e execução de testes  
+    *Levantamento de requisitos
+    *Estudo das ferramentas a serem utilizadas
+    *Codificação das atividades propostas
+    *Elaboração e execução de testes  
   
   
 ##Links que podem ser úteis para o desenvolvimento do projeto.  
