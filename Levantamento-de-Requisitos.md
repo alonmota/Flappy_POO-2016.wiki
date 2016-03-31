@@ -1,1 +1,1 @@
-#Seção para relatar levantamento de requisitos
+##Seção para elaborar o levantamento de requisitos
