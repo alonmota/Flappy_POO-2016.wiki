@@ -1,7 +1,7 @@
 Welcome to the Paralel_POO-2016 wiki!
 
 #Etapas do projeto:
-* Levantamento de requisitos
+* [Levantamento de requisitos](https://github.com/alonmota/Paralel_POO-2016/wiki/Levantamento-de-Requisitos)
 * Estudo das ferramentas a serem utilizadas
 * Codificação das atividades propostas
 * Elaboração e execução de testes  
