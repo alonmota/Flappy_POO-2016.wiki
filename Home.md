@@ -15,4 +15,5 @@ Welcome to the Paralel_POO-2016 wiki!
 [Tutorial de programação em Java](https://docs.oracle.com/javase/tutorial/)
 [Recursos disponibilizados nos pacotes originais da linguagem Java](https://docs.oracle.com/javase/8/docs/api/index.html)
 [Android Studio Tutorial - Vídeo](https://youtu.be/nBD4xhH5vIE)
+
 [Exemplo de possibilidade de uso da AndEngine](https://www.raywenderlich.com/12065/how-to-create-a-simple-android-game)
