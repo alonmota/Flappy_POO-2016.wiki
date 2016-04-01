@@ -2,6 +2,6 @@
 
 * Definir como vai ser o game.
 
-`myFunction`
+`#include<stdio.h>`
 
 [Voltar para home](https://github.com/alonmota/Paralel_POO-2016/wiki)
