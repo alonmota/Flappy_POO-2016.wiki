@@ -1,6 +1,6 @@
 ##Seção para elaborar o levantamento de requisitos
 
-* Definir o enredo do game!
+* [Enredo do game!](https://github.com/alonmota/Parallel_POO-2016/wiki/Enredo)
 
 `Game 2D - Endless Runner - Parallel`  
 `Abstrato:`   
