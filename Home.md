@@ -5,7 +5,7 @@ Welcome to the Paralel_POO-2016 wiki!
 * [Estudo das ferramentas a serem utilizadas](https://github.com/alonmota/Paralel_POO-2016/wiki/Estudo-das-ferramentas)
 * [Codificação das atividades propostas](https://github.com/alonmota/Paralel_POO-2016/wiki/Codifica%C3%A7%C3%A3o)
 * [Elaboração e execução de testes](https://github.com/alonmota/Paralel_POO-2016/wiki/Testes) 
-* [away](https://github.com/alonmota/Paralel_POO-2016/wiki/away)
+
   
   
 ##Links que podem ser úteis. 
