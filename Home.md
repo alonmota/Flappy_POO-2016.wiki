@@ -19,3 +19,4 @@ Welcome to the Paralel_POO-2016 wiki!
 [Exemplo de possibilidade de uso da AndEngine](https://www.raywenderlich.com/12065/how-to-create-a-simple-android-game)  
 [Tutorials - AndEngine](http://www.matim-dev.com/tutorials.html)  
 `^ Não sei se esse tutorial é bom... ^`  
+[Tutorial Android AndEngine/Eclipse] (http://pt.slideshare.net/DiegoLopesMarques/desenvolvimento-de-jogos-para-android-com-andengine)  
