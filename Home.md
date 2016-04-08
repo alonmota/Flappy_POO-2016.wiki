@@ -21,3 +21,4 @@ Welcome to the Paralel_POO-2016 wiki!
 `^ Não sei se esse tutorial é bom... ^`  
 [Tutorial Android AndEngine/Eclipse](http://pt.slideshare.net/DiegoLopesMarques/desenvolvimento-de-jogos-para-android-com-andengine)  
 [Android Studio Vs. Eclipse](https://www.airpair.com/android/android-studio-vs-eclipse)  
+[Opening Existing Eclipse Projects on Android Studio](http://stackoverflow.com/questions/16584263/how-do-i-open-my-existing-eclipse-projects-in-android-studio)  
