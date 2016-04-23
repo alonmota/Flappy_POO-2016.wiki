@@ -1,10 +1,10 @@
-##Seção para organização da codificação
-
-* [Projeto em Eclipse](https://github.com/alonmota/Parallel_POO-2016/tree/master/Parallel)  
-    `^ Hoje, 09/04, ainda é um mero esqueleto. ^`  
+##Seção para organização da codificação  
   
-* [Projeto em Android Studio](https://github.com/alonmota/Parallel_POO-2016/tree/master/Parallel%20-%20AS)  
-    `^ Contando que decidimos usar o Eclipse, esse projeto deverá permanecer estagnado.  ^`  
+* Parallel  
+ * [Projeto em Eclipse](https://github.com/alonmota/Parallel_POO-2016/tree/master/Parallel)  
+ * [Projeto em Android Studio](https://github.com/alonmota/Parallel_POO-2016/tree/master/Parallel%20-%20AS)  
   
+* Flappy  
+ * [Menu - Início](https://github.com/alonmota/Parallel_POO-2016/tree/master/Flappy)  
   
 [Voltar para home](https://github.com/alonmota/Paralel_POO-2016/wiki)  
