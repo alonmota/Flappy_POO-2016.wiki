@@ -18,7 +18,6 @@ Welcome to the Paralel_POO-2016 wiki!
 [Android Studio Tutorial - Vídeo](https://youtu.be/nBD4xhH5vIE)  
 [Exemplo de possibilidade de uso da AndEngine](https://www.raywenderlich.com/12065/how-to-create-a-simple-android-game)  
 [Tutorials - AndEngine](http://www.matim-dev.com/tutorials.html)  
-`^ Não sei se esse tutorial é bom... ^`  
 [Tutorial Android AndEngine/Eclipse](http://pt.slideshare.net/DiegoLopesMarques/desenvolvimento-de-jogos-para-android-com-andengine)  
 [Android Studio Vs. Eclipse](https://www.airpair.com/android/android-studio-vs-eclipse)  
 [Opening Existing Eclipse Projects on Android Studio](http://stackoverflow.com/questions/16584263/how-do-i-open-my-existing-eclipse-projects-in-android-studio)  
