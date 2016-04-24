@@ -10,7 +10,8 @@ Welcome to the Paralel_POO-2016 wiki!
   
 ##Links que podem ser úteis. 
 [Tutorial Android](http://developer.android.com/intl/pt-br/training/index.html)  
-[Guia para o uso do git](http://rogerdudler.github.io/git-guide/index.pt_BR.html)  
+[Guia para o uso do git, basico](http://rogerdudler.github.io/git-guide/index.pt_BR.html)  
+[Guia para o uso do git, detalhado](https://git-scm.com/book/pt-br/v1/Primeiros-passos)  
 [Plataforma trello](https://trello.com/)  
 [Guia de programação em Java](https://www.caelum.com.br/apostila-java-orientacao-objetos/)  
 [Tutorial de programação em Java](https://docs.oracle.com/javase/tutorial/)  
