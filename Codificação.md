@@ -3,6 +3,7 @@
   
 * Flappy  
  * [Menu - Início](https://github.com/alonmota/Parallel_POO-2016/tree/master/Flappy)  
+ * [Desenvolvimento do jogo - Início](https://github.com/alonmota/Flappy_POO-2016/tree/master/TapFlappy)  
   
 * Parallel  
  * Projeto removido! 
