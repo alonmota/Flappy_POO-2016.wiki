@@ -4,7 +4,7 @@
   
 * ###[Coletânea de assets!](https://github.com/alonmota/Parallel_POO-2016/tree/master/Assets)  
 
-* ###Links úteis.  
+* ###Links úteis!  
  * [Tutorial Android](http://developer.android.com/intl/pt-br/training/index.html)  
  * [Guia para o uso do git, basico](http://rogerdudler.github.io/git-guide/index.pt_BR.html)  
  * [Guia para o uso do git, detalhado](https://git-scm.com/book/pt-br/v1/Primeiros-passos)  
